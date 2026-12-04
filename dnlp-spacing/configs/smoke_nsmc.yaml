@@ -1,0 +1,10 @@
+seed: 42
+paths: {data_dir: smoke_out/data, results_dir: smoke_out/results, ckpt_dir: smoke_out/ckpt, vocab: smoke_out/vocab.json}
+data: {source: nsmc, min_chars: 5, max_chars: 100, min_words: 2, valid_ratio: 0.1, max_train_samples: 20000}
+ood: {enabled: false, source: nsmc, n_samples: 1000}
+vocab: {min_freq: 2, normalize_digits: true}
+train: {epochs: 2, batch_size: 128, lr: 0.002, patience: 3, grad_clip: 1.0}
+models:
+  B: {emb_dim: 32, hidden: 32, layers: 1, bidirectional: true, dropout: 0.1}
+  C: {emb_dim: 32, hidden: 32, layers: 1, bidirectional: false, dropout: 0.1}
+baseline: {bigram_min_count: 1}

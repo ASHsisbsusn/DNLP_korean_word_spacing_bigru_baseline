@@ -1,0 +1,66 @@
+{
+  "A0": {
+    "accuracy": 0.734517471635571,
+    "macro_f1": 0.4234707828817397,
+    "space_precision": 0.0,
+    "space_recall": 0.0,
+    "space_f1": 0.0,
+    "confusion": {
+      "TN": 137830,
+      "FP": 0,
+      "FN": 49817,
+      "TP": 0
+    },
+    "exact_match": 0.0,
+    "n_sentences": 9102,
+    "n_boundaries": 187647
+  },
+  "A": {
+    "accuracy": 0.8538372582561938,
+    "macro_f1": 0.8034887219904758,
+    "space_precision": 0.7612724047796864,
+    "space_recall": 0.6547764819238413,
+    "space_f1": 0.7040198564722387,
+    "confusion": {
+      "TN": 127601,
+      "FP": 10229,
+      "FN": 17198,
+      "TP": 32619
+    },
+    "exact_match": 0.04834102395078005,
+    "n_sentences": 9102,
+    "n_boundaries": 187647
+  },
+  "B": {
+    "accuracy": 0.9151118856150111,
+    "macro_f1": 0.8925112308074692,
+    "space_precision": 0.827192677557641,
+    "space_recall": 0.8598871871048036,
+    "space_f1": 0.8432231331752016,
+    "confusion": {
+      "TN": 128881,
+      "FP": 8949,
+      "FN": 6980,
+      "TP": 42837
+    },
+    "exact_match": 0.22775214238628871,
+    "n_sentences": 9102,
+    "n_boundaries": 187647
+  },
+  "C": {
+    "accuracy": 0.8079905354202306,
+    "macro_f1": 0.755925421323576,
+    "space_precision": 0.6347360397162012,
+    "space_recall": 0.6518859024027942,
+    "space_f1": 0.6431966726084373,
+    "confusion": {
+      "TN": 119142,
+      "FP": 18688,
+      "FN": 17342,
+      "TP": 32475
+    },
+    "exact_match": 0.027796088771698528,
+    "n_sentences": 9102,
+    "n_boundaries": 187647
+  }
+}

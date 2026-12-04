@@ -1,0 +1,18 @@
+{
+  "valid": {
+    "accuracy": 0.7281168790010775,
+    "macro_f1": 0.42133543618991726,
+    "space_precision": 0.0,
+    "space_recall": 0.0,
+    "space_f1": 0.0,
+    "confusion": {
+      "TN": 68925,
+      "FP": 0,
+      "FN": 25737,
+      "TP": 0
+    },
+    "exact_match": 0.0,
+    "n_sentences": 4565,
+    "n_boundaries": 94662
+  }
+}

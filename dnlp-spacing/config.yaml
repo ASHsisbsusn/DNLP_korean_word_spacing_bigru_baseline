@@ -1,0 +1,49 @@
+# 한국어 띄어쓰기 교정 — 전체 실험 설정 (seed 포함)
+seed: 42
+
+paths:
+  data_dir: data            # 원본·가공 데이터 (git 제외)
+  results_dir: results      # 표, 리포트, 오류 분석 (git 포함)
+  ckpt_dir: checkpoints     # 학습된 모델 (git 제외)
+  vocab: vocab.json         # 어휘 (git 포함)
+
+data:
+  source: klue_ynat         # klue_ynat | nsmc
+  min_chars: 5              # 공백 제외 최소 글자 수
+  max_chars: 100            # 공백 제외 최대 글자 수
+  min_words: 2              # 최소 어절 수 (경계가 1개 이상 있어야 함)
+  valid_ratio: 0.1          # 공식 train 중 valid 비율
+  max_train_samples: null   # 스모크 테스트용 (null이면 전체)
+
+ood:                        # 다른 문체(구어체) 일반화 평가 — 학습/설정 선택에는 쓰지 않음
+  enabled: true
+  source: nsmc
+  n_samples: 5000
+
+vocab:
+  min_freq: 2               # train 빈도 < 2 인 글자는 <UNK>
+  normalize_digits: true    # 직접 구현 추가 기능: 모든 숫자 글자를 '0'으로 통일
+
+train:
+  epochs: 15
+  batch_size: 128
+  lr: 0.002
+  patience: 3               # valid macro-F1 기준 조기 종료
+  grad_clip: 1.0
+
+models:
+  B:                        # 문자 BiGRU
+    emb_dim: 128
+    hidden: 128
+    layers: 2
+    bidirectional: true
+    dropout: 0.3
+  C:                        # B에서 '한 요인'만 변경: 양방향 → 단방향
+    emb_dim: 128
+    hidden: 128
+    layers: 2
+    bidirectional: false
+    dropout: 0.3
+
+baseline:
+  bigram_min_count: 1       # 바이그램 통계를 신뢰하기 위한 최소 관측 수

@@ -1,0 +1,33 @@
+{
+  "vocab": {
+    "min_freq": 2,
+    "vocab_size": 1537,
+    "train_char_types": 1661,
+    "train_char_tokens": 894227,
+    "train_token_coverage": 0.999859
+  },
+  "oov_valid": {
+    "tokens": 99227,
+    "unk_tokens": 34,
+    "oov_token_rate": 0.000343,
+    "types": 1259,
+    "unk_types": 32,
+    "oov_type_rate": 0.025417
+  },
+  "oov_test": {
+    "tokens": 196749,
+    "unk_tokens": 207,
+    "oov_token_rate": 0.001052,
+    "types": 1543,
+    "unk_types": 167,
+    "oov_type_rate": 0.108231
+  },
+  "oov_ood": {
+    "tokens": 138018,
+    "unk_tokens": 6737,
+    "oov_token_rate": 0.048812,
+    "types": 1454,
+    "unk_types": 279,
+    "oov_type_rate": 0.191884
+  }
+}

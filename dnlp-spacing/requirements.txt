@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+pyyaml
+datasets>=2.14      # KLUE(Hugging Face) 로딩용 (실패 시 urllib 대체 경로)
+pandas
+pyarrow             # parquet 읽기용
